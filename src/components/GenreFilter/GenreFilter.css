@@ -1,0 +1,37 @@
+.genre-filter {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding: 24px 48px 8px;
+  background-color: #111;
+  -webkit-overflow-scrolling: touch;
+}
+
+.genre-button {
+  flex: 0 0 auto;
+  padding: 10px 18px;
+  border: 1px solid #555;
+  border-radius: 999px;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.08);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.genre-button:hover,
+.genre-button-active {
+  border-color: #e50914;
+  background-color: #e50914;
+}
+
+@media (max-width: 700px) {
+  .genre-filter {
+    padding: 22px 20px 6px;
+  }
+
+  .genre-button {
+    padding: 9px 15px;
+    font-size: 14px;
+  }
+}

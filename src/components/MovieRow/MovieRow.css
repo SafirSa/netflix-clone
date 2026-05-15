@@ -1,0 +1,70 @@
+.movie-row {
+  padding: 30px 48px 60px;
+  background-color: #111;
+  overflow: hidden;
+}
+
+.movie-row-title {
+  margin: 0 0 18px;
+  font-size: 26px;
+}
+
+.movie-row-list {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding-bottom: 18px;
+  scroll-snap-type: inline proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.movie-row-message {
+  margin: 0 0 18px;
+  color: #b3b3b3;
+}
+
+.movie-row-list::-webkit-scrollbar {
+  height: 8px;
+}
+
+.movie-row-list::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background-color: #333;
+}
+
+.load-more-button {
+  margin-top: 10px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  background-color: #e50914;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.load-more-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+@media (max-width: 700px) {
+  .movie-row {
+    padding: 28px 20px 48px;
+  }
+
+  .movie-row-title {
+    font-size: 22px;
+  }
+
+  .movie-row-list {
+    gap: 14px;
+    margin-inline: -20px;
+    padding-inline: 20px;
+  }
+
+  .load-more-button {
+    width: 100%;
+  }
+}

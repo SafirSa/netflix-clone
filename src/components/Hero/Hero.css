@@ -1,0 +1,88 @@
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - 88px);
+  padding: 0 48px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-label {
+  margin: 0 0 12px;
+  color: #e50914;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 56px);
+  line-height: 1.05;
+}
+
+.hero-description {
+  max-width: 520px;
+  margin: 20px 0;
+  color: #e5e5e5;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.hero-buttons button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.play-button {
+  color: black;
+  background-color: white;
+}
+
+.info-button {
+  color: white;
+  background-color: rgba(109, 109, 110, 0.75);
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: auto;
+    padding: 72px 20px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-description {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero {
+    padding: 56px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+  }
+}
